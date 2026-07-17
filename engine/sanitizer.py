@@ -44,7 +44,7 @@ class PDFSanitizer:
                             max(0, rect.x0 - offset), rect.y0 - pad,
                             rect.x1 + offset, rect.y1 + pad
                         )
-                    else:  # value_only
+                    else:  
                         if is_arabic:
                             target = fitz.Rect(
                                 max(0, rect.x0 - offset), rect.y0 - pad,
